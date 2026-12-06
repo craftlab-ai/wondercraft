@@ -1,37 +1,38 @@
-# Exemplo — Célula, o básico
+# Example — Cell, the basics
 
-Sessão real de teste da Wondercraft: diagnóstico em duas perguntas
-(objetivo: entender o básico; modo: ler), cartão de curso e lições
-com verificação uma por vez.
+A real Wondercraft test session: two-question diagnosis
+(goal: understand the basics; mode: read), course card and lessons
+with one check at a time. The session ran in Brazilian Portuguese; this
+summary is translated.
 
-**Curso: Célula — o básico**
-Você vai entender o que é uma célula sem decorar, ligando cada peça
-ao trabalho que ela faz.
+**Course: Cell — the basics**
+You will understand what a cell is without memorizing, tying each part
+to the work it does.
 
-Ao final, você vai:
-- **Explicar** por que a célula é a menor unidade da vida
-- **Identificar** as três partes que nenhuma célula pode perder
-- **Descrever** como ela produz e gasta energia
-- **Reconhecer** como uma célula vira duas
+By the end, you will:
+- **Explain** why the cell is the smallest unit of life
+- **Identify** the three parts no cell can lose
+- **Describe** how it produces and spends energy
+- **Recognize** how one cell becomes two
 
-3 seções · 9 lições · ~3 min cada · modo ler
+3 sections · 9 lessons · ~3 min each · mode read
 
-## Lição 1 — O que está vivo numa gota d'água?
+## Lesson 1 — What is alive in a drop of water?
 
-Pergunta-gancho com o caso de Leeuwenhoek, cartão-resumo
-(fronteira / energia / cópia), conceito nomeado depois do caso e
-verificação: "o que faz a bactéria estar viva e a pedra não?"
+Hook question with Leeuwenhoek's case, summary card
+(boundary / energy / copy), concept named after the case and
+a check: "what makes the bacterium alive and the rock not?"
 
-## Lição 2 — O kit mínimo de sobrevivência
+## Lesson 2 — The minimum survival kit
 
-Membrana (portão), citoplasma (oficina) e DNA (receita), apresentados
-removendo uma peça por vez. Erro do aluno vira revisão agendada.
+Membrane (gate), cytoplasm (workshop) and DNA (recipe), shown by
+removing one piece at a time. The student's mistake becomes a scheduled review.
 
-## Lição 3 — A moeda da célula
+## Lesson 3 — The cell's currency
 
-Comida é o arroz, ATP é o dinheiro: mitocôndria troca glicose +
-oxigênio por ATP. Verificação de completar a frase.
+Food is the rice, ATP is the money: the mitochondrion trades glucose +
+oxygen for ATP. Complete-the-sentence check.
 
-## Lição 4 — Uma vira duas
+## Lesson 4 — One becomes two
 
-Mitose como fotocopiadora de receita: copiar o DNA antes de dividir.
+Mitosis as a recipe photocopier: copy the DNA before dividing.

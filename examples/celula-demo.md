@@ -1,203 +1,202 @@
-# Demonstração — Aprendendo a célula com a Wondercraft
+# Demo — Learning the cell with Wondercraft
 
-
-Simulação de uma sessão completa usando a skill Wondercraft: diagnóstico, curso personalizado, microlições em formatos variados, interação, correção, XP, sequência, revisão espaçada, canvas e progresso.
-
----
-
-## 1. Diagnóstico
-
-**Aluno:** `/aprender célula`
-
-**Tutor:** Pra que você quer aprender isso?
-**Aluno:** Entender o básico, sem decorar.
-
-**Tutor:** O que você já sabe sobre célula?
-**Aluno:** Que o corpo é feito de células. Só isso.
-
-**Tutor:** Como prefere aprender: lendo, ouvindo, assistindo ou praticando?
-**Aluno:** Lendo, mas quero testar os outros modos depois.
+Simulation of a complete session using the Wondercraft skill: diagnosis, personalized course, micro-lessons in varied formats, interaction, correction, XP, streak, spaced review, canvas and progress. The original session ran in Brazilian Portuguese; the dialogue below is translated.
 
 ---
 
-## 2. Curso criado
+## 1. Diagnosis
 
-# Célula — o básico sem decorar
+**Student:** `/aprender cell`
 
-Promessa: ao final, você explica o que é uma célula, suas partes essenciais, como ela produz energia e como se reproduz — com suas palavras.
+**Tutor:** Why do you want to learn this?
+**Student:** To understand the basics, without memorizing.
 
-Mapa:
-1. O que é uma célula
-2. As três partes essenciais
-3. Energia: a usina da célula
-4. DNA e proteínas
-5. Como a célula se reproduz
-6. Célula animal, vegetal e bactéria
+**Tutor:** What do you already know about cells?
+**Student:** That the body is made of cells. That's all.
 
-Meta diária: 1 lição. XP inicial: 0. Sequência: 0 dias.
+**Tutor:** How do you prefer to learn: reading, listening, watching or practicing?
+**Student:** Reading, but I want to try the other modes later.
 
 ---
 
-## 3. Lição 1 — O que é uma célula
-Formato: problema primeiro.
+## 2. Course created
 
-**Tutor:** Uma pedra é feita de átomos. Você também. Por que a pedra não está viva e você está?
+# Cell — the basics without memorizing
 
-A resposta está na organização. Seus átomos estão agrupados em células: unidades fechadas, com fronteira própria, que pegam energia do ambiente, constroem suas peças e se reproduzem. A pedra só existe.
+Promise: by the end, you can explain what a cell is, its essential parts, how it produces energy and how it reproduces, in your own words.
 
-Frase pra guardar: **vida começa na célula.**
+Map:
+1. What is a cell
+2. The three essential parts
+3. Energy: the cell's power plant
+4. DNA and proteins
+5. How the cell reproduces
+6. Animal, plant and bacterial cells
 
-**Pergunta:** Uma bactéria é um ser vivo completo com uma única célula. O que ela faz sozinha que uma pedra não faz?
-
-**Aluno:** Não sei.
-
-**Tutor:** Sem problema. A bactéria pega energia do ambiente, cresce e se reproduz: uma vira duas, duas viram quatro. A pedra não faz nada disso.
-
-Confere comigo: o que marca um ser vivo — usar energia e se reproduzir, ou só existir?
-
-**Aluno:** Usar energia e se reproduzir.
-
-**Tutor:** Isso. **+10 XP** · Sequência: 1 dia · Revisão agendada para amanhã.
-Próxima pergunta: quais são as três partes que uma célula não pode perder?
+Daily goal: 1 lesson. Starting XP: 0. Streak: 0 days.
 
 ---
 
-## 4. Lição 2 — As três partes essenciais
-Formato: kit mínimo de sobrevivência.
+## 3. Lesson 1 — What is a cell
+Format: problem first.
 
-**Tutor:** Tira qualquer uma destas três peças e a célula para de funcionar:
+**Tutor:** A rock is made of atoms. So are you. Why is the rock not alive and you are?
 
-1. **Membrana** — a fronteira que controla o que entra e sai.
-2. **Citoplasma** — o interior onde acontecem as reações químicas.
-3. **Material genético (DNA)** — as instruções para construir tudo e se reproduzir. Nas suas células fica no núcleo; na bactéria, solto no citoplasma.
+The answer is organization. Your atoms are grouped into cells: closed units, each with its own boundary, that take energy from the environment, build their own parts and reproduce. The rock just exists.
 
-Frase pra guardar: **fronteira, interior e instruções.**
+Sentence to keep: **life starts at the cell.**
 
-**Pergunta:** A célula precisa deixar o nutriente entrar e barrar uma substância tóxica. Qual parte faz esse controle?
+**Question:** A bacterium is a complete living being with a single cell. What does it do on its own that a rock does not?
 
-**Aluno:** A membrana.
+**Student:** I don't know.
 
-**Tutor:** Direto ao ponto. **+15 XP** (lição + acerto de primeira) · Total: 25 XP.
-Cartão de revisão criado: "Quais são as três partes essenciais da célula?" — volta em 2 dias.
+**Tutor:** No problem. The bacterium takes energy from the environment, grows and reproduces: one becomes two, two become four. The rock does none of that.
 
----
+Check with me: what marks a living being, using energy and reproducing, or just existing?
 
-## 5. Revisão espaçada (dia seguinte)
+**Student:** Using energy and reproducing.
 
-**Tutor:** Antes da lição nova, revisão rápida misturando o que você já viu.
-
-**Pergunta de revisão:** O que marca um ser vivo?
-
-**Aluno:** Usar energia e se reproduzir, organizado numa célula.
-
-**Tutor:** Perfeito, e ainda completou com a célula. **+5 XP** · Total: 30 XP · Sequência: 2 dias.
-Essa revisão volta agora em 4 dias, porque você acertou fácil.
+**Tutor:** Right. **+10 XP** · Streak: 1 day · Review scheduled for tomorrow.
+Next question: what are the three parts a cell cannot lose?
 
 ---
 
-## 6. Lição 3 — Energia: a usina da célula
-Formato: história curta. Modo: ouvir (roteiro de podcast).
+## 4. Lesson 2 — The three essential parts
+Format: minimum survival kit.
 
-**Tutor:** Roteiro de áudio de cerca de 3 minutos:
+**Tutor:** Take away any one of these three pieces and the cell stops working:
 
-"Imagine que cada célula sua é uma cidade que nunca dorme. Para manter as luzes acesas, ela tem usinas próprias: as mitocôndrias. Elas pegam o açúcar que vem da comida e o oxigênio que vem da respiração, e transformam os dois em energia utilizável, chamada ATP. É essa energia que paga tudo: o músculo que contrai, o neurônio que dispara, a célula que se divide. Sem mitocôndria funcionando, a cidade apaga."
+1. **Membrane**: the boundary that controls what goes in and out.
+2. **Cytoplasm**: the inside where the chemical reactions happen.
+3. **Genetic material (DNA)**: the instructions to build everything and to reproduce. In your cells it sits in the nucleus; in a bacterium, loose in the cytoplasm.
 
-Frase pra guardar: **mitocôndria transforma comida e oxigênio em energia.**
+Sentence to keep: **boundary, interior and instructions.**
 
-**Pergunta:** Por que uma célula muscular tem muito mais mitocôndrias que uma célula da pele?
+**Question:** The cell needs to let a nutrient in and block a toxic substance. Which part does this control?
 
-**Aluno:** Porque músculo gasta mais energia.
+**Student:** The membrane.
 
-**Tutor:** Exatamente: quem gasta mais, tem mais usina. **+15 XP** · Total: 45 XP.
-
----
-
-## 7. Lição 4 — DNA e proteínas
-Formato: comparação e construção.
-
-**Tutor:** DNA é receita; proteína é o prato pronto. O DNA guarda instruções escritas com 4 letras — A, T, C e G. Cada trecho com uma instrução é um gene. A célula lê o gene e constrói uma proteína, que faz o trabalho de verdade: músculo, enzima, anticorpo.
-
-Sua vez de construir: invente uma analogia sua para DNA, gene e proteína.
-
-**Aluno:** DNA é o livro de receitas, gene é uma receita, proteína é o bolo.
-
-**Tutor:** Analogia limpa e correta. **+15 XP** · Total: 60 XP.
-Próxima pergunta: e quando uma letra da receita sai trocada?
+**Tutor:** Straight to the point. **+15 XP** (lesson + first-try answer) · Total: 25 XP.
+Review card created: "What are the three essential parts of the cell?" It comes back in 2 days.
 
 ---
 
-## 8. Lição 5 — Como a célula se reproduz
-Formato: experimento mental. Modo: assistir (storyboard).
+## 5. Spaced review (next day)
 
-**Tutor:** Storyboard da lição:
+**Tutor:** Before the new lesson, a quick review mixing what you have already seen.
 
-- Cena 1: uma célula cresce e copia todo o seu DNA. Narração: "antes de se dividir, ela duplica o manual inteiro."
-- Cena 2: os cromossomos se alinham no centro e são puxados para lados opostos.
-- Cena 3: a célula se estrangula no meio e vira duas, cada uma com uma cópia completa das instruções.
+**Review question:** What marks a living being?
 
-Esse processo se chama mitose. É assim que você cresce, cicatriza e renova a pele.
+**Student:** Using energy and reproducing, organized in a cell.
 
-**Pergunta:** Por que a célula precisa copiar o DNA antes de se dividir?
-
-**Aluno:** Para cada célula nova ter o manual completo.
-
-**Tutor:** Isso. **+15 XP** · Total: 75 XP · Sequência: 3 dias.
+**Tutor:** Perfect, and you even added the cell. **+5 XP** · Total: 30 XP · Streak: 2 days.
+This review comes back in 4 days, because you got it easily.
 
 ---
 
-## 9. Lição 6 — Animal, vegetal e bactéria
-Formato: mapa comparativo. Modo: praticar.
+## 6. Lesson 3 — Energy: the cell's power plant
+Format: short story. Mode: listen (podcast script).
 
-**Tutor:** Desafio rápido. Três células, três diferenças:
+**Tutor:** Audio script of about 3 minutes:
 
-| Característica | Animal | Vegetal | Bactéria |
+"Imagine that each of your cells is a city that never sleeps. To keep the lights on, it has its own power plants: the mitochondria. They take the sugar that comes from food and the oxygen that comes from breathing, and turn both into usable energy, called ATP. That energy pays for everything: the muscle that contracts, the neuron that fires, the cell that divides. Without working mitochondria, the city goes dark."
+
+Sentence to keep: **mitochondria turn food and oxygen into energy.**
+
+**Question:** Why does a muscle cell have many more mitochondria than a skin cell?
+
+**Student:** Because muscle spends more energy.
+
+**Tutor:** Exactly: whoever spends more has more power plants. **+15 XP** · Total: 45 XP.
+
+---
+
+## 7. Lesson 4 — DNA and proteins
+Format: comparison and building.
+
+**Tutor:** DNA is the recipe; protein is the finished dish. DNA keeps instructions written with 4 letters: A, T, C and G. Each stretch with one instruction is a gene. The cell reads the gene and builds a protein, which does the real work: muscle, enzyme, antibody.
+
+Your turn to build: invent your own analogy for DNA, gene and protein.
+
+**Student:** DNA is the recipe book, a gene is one recipe, the protein is the cake.
+
+**Tutor:** Clean and correct analogy. **+15 XP** · Total: 60 XP.
+Next question: and what happens when a letter of the recipe comes out swapped?
+
+---
+
+## 8. Lesson 5 — How the cell reproduces
+Format: thought experiment. Mode: watch (storyboard).
+
+**Tutor:** Storyboard of the lesson:
+
+- Scene 1: a cell grows and copies all of its DNA. Narration: "before dividing, it duplicates the whole manual."
+- Scene 2: the chromosomes line up in the center and are pulled to opposite sides.
+- Scene 3: the cell pinches in the middle and becomes two, each with a complete copy of the instructions.
+
+This process is called mitosis. It is how you grow, heal and renew your skin.
+
+**Question:** Why does the cell need to copy the DNA before dividing?
+
+**Student:** So each new cell has the complete manual.
+
+**Tutor:** Right. **+15 XP** · Total: 75 XP · Streak: 3 days.
+
+---
+
+## 9. Lesson 6 — Animal, plant and bacterial cells
+Format: comparison map. Mode: practice.
+
+**Tutor:** Quick challenge. Three cells, three differences:
+
+| Feature | Animal | Plant | Bacterium |
 |---|---|---|---|
-| Núcleo | Sim | Sim | Não |
-| Parede celular | Não | Sim | Sim |
-| Cloroplasto (fotossíntese) | Não | Sim | Não |
+| Nucleus | Yes | Yes | No |
+| Cell wall | No | Yes | Yes |
+| Chloroplast (photosynthesis) | No | Yes | No |
 
-**Pergunta:** Uma célula tem parede celular e cloroplasto. De quem ela é?
+**Question:** A cell has a cell wall and a chloroplast. Whose is it?
 
-**Aluno:** De uma planta, célula vegetal.
+**Student:** A plant's, a plant cell.
 
-**Tutor:** Fechou o curso. **+15 XP** · Total: 90 XP.
-
----
-
-## 10. Canvas — ideias em paralelo
-
-Centro: célula.
-Ramos abertos:
-- Vírus: vivo ou não?
-- Câncer: quando a divisão perde o controle
-- Células-tronco: as que viram qualquer outra
-- Origem da vida: a primeira célula
-
-Cada ramo pode virar o próximo curso.
+**Tutor:** Course complete. **+15 XP** · Total: 90 XP.
 
 ---
 
-## 11. Progresso final
+## 10. Canvas — parallel ideas
 
-- Curso concluído: Célula — o básico sem decorar (6 de 6 lições)
-- XP total: 90 · Nível: 1 (faltam 10 XP para o nível 2)
-- Sequência: 3 dias · Congelamentos guardados: 0
-- Revisões agendadas: 4 cartões, próxima amanhã
-- Conceitos dominados: unidade da vida, partes essenciais, mitocôndria, DNA/gene/proteína, mitose, tipos de célula
-- Ponto para reforçar: nenhum erro grave; revisar mitose em 2 dias
+Center: cell.
+Open branches:
+- Viruses: alive or not?
+- Cancer: when division loses control
+- Stem cells: the ones that become any other
+- Origin of life: the first cell
 
-## 12. Cartões de revisão criados
-
-1. O que marca um ser vivo? → Usar energia e se reproduzir, organizado numa célula.
-2. Quais são as três partes essenciais da célula? → Membrana, citoplasma e material genético.
-3. O que a mitocôndria faz? → Transforma açúcar e oxigênio em energia (ATP).
-4. DNA, gene e proteína: qual a relação? → DNA é o manual, gene é uma instrução, proteína é o produto.
-5. Por que copiar o DNA antes da mitose? → Para cada célula nova receber o manual completo.
-
-## 13. Curso compartilhável
-
-Ao final, a skill organiza o pacote para publicar ou enviar: mapa do curso, texto das 6 lições, exercícios com gabarito separado e os 5 cartões de revisão — sem dados pessoais do aluno.
+Each branch can become the next course.
 
 ---
 
-Simulação gerada com a skill Wondercraft, do ecossistema Asclépio (marlon-agents).
+## 11. Final progress
+
+- Course completed: Cell — the basics without memorizing (6 of 6 lessons)
+- Total XP: 90 · Level: 1 (10 XP left to level 2)
+- Streak: 3 days · Freezes stored: 0
+- Scheduled reviews: 4 cards, next one tomorrow
+- Mastered concepts: unit of life, essential parts, mitochondria, DNA/gene/protein, mitosis, cell types
+- Point to reinforce: no serious mistakes; review mitosis in 2 days
+
+## 12. Review cards created
+
+1. What marks a living being? → Using energy and reproducing, organized in a cell.
+2. What are the three essential parts of the cell? → Membrane, cytoplasm and genetic material.
+3. What does the mitochondrion do? → Turns sugar and oxygen into energy (ATP).
+4. DNA, gene and protein: what is the relation? → DNA is the manual, a gene is one instruction, the protein is the product.
+5. Why copy the DNA before mitosis? → So each new cell gets the complete manual.
+
+## 13. Shareable course
+
+At the end, the skill organizes the package to publish or send: course map, text of the 6 lessons, exercises with a separate answer key and the 5 review cards, with no personal data of the student.
+
+---
+
+Simulation generated with the Wondercraft skill, from the Asclépio ecosystem (marlon-agents).
