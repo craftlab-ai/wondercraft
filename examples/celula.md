@@ -17,6 +17,21 @@ By the end, you will:
 
 3 sections · 9 lessons · ~3 min each · mode read
 
+### Section 1 — What makes a cell alive?
+1. What is alive in a drop of water?
+2. The minimum survival kit
+3. The cell's currency
+
+### Section 2 — How a cell runs and copies itself
+4. One becomes two
+5. The recipe and the dish
+6. Same recipe, different jobs
+
+### Section 3 — Many kinds of cells
+7. Animal or plant?
+8. The cell with no nucleus
+9. When division loses control
+
 ## Lesson 1 — What is alive in a drop of water?
 
 Hook question with Leeuwenhoek's case, summary card
@@ -36,3 +51,32 @@ oxygen for ATP. Complete-the-sentence check.
 ## Lesson 4 — One becomes two
 
 Mitosis as a recipe photocopier: copy the DNA before dividing.
+
+## Lesson 5 — The recipe and the dish
+
+DNA as a recipe book, gene as one recipe, protein as the finished
+dish. The student builds their own analogy; the tutor corrects it
+only where it breaks.
+
+## Lesson 6 — Same recipe, different jobs
+
+Every cell in the body has the same DNA, but a muscle cell and a skin
+cell read different genes. Check: why does a muscle cell hold many more
+mitochondria than a skin cell?
+
+## Lesson 7 — Animal or plant?
+
+Comparison table (nucleus, cell wall, chloroplast) and a practice
+challenge: "a cell has a wall and a chloroplast, whose is it?"
+
+## Lesson 8 — The cell with no nucleus
+
+The bacterium again, now as a contrast: DNA loose in the cytoplasm,
+a wall, no nucleus. Prediction question: what must change when the
+recipe is not in a protected room?
+
+## Lesson 9 — When division loses control
+
+Callback to lesson 4: if copying and dividing never stop, you get a
+tumor. Closes the course with the student explaining, in their own words,
+what a cell is, its parts, its energy and how it divides.
