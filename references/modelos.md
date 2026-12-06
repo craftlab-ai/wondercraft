@@ -1,73 +1,75 @@
-# Modelos Wondercraft
+# Wondercraft Templates
 
-Modelos de preenchimento usados pela skill. São andaimes, não moldes:
-a forma de cada lição muda com o tema e com o aluno.
+Fill-in templates used by the skill. They are scaffolding, not molds:
+the form of each lesson changes with the topic and the student.
 
-## Cartão de curso
+## Course card
 
 ```markdown
-**Curso: <título curto>**
-<Promessa em 1-2 frases, falando com o aluno: "você vai...">
+**Course: <short title>**
+<Promise in 1-2 sentences, speaking to the student: "you will...">
 
-Ao final, você vai:
-- **<Verbo>** <habilidade 1>
-- **<Verbo>** <habilidade 2>
-- **<Verbo>** <habilidade 3>
-- **<Verbo>** <habilidade 4>
+By the end, you will:
+- **<Verb>** <skill 1>
+- **<Verb>** <skill 2>
+- **<Verb>** <skill 3>
+- **<Verb>** <skill 4>
 
-<X> seções · <Y> lições · ~3 min cada · modo <ler/ouvir/assistir/praticar>
+<X> sections · <Y> lessons · ~3 min each · mode <read/listen/watch/practice>
 
-### <Seção 1 — problema que ela resolve>
-1. <Lição com título-descoberta>
+### <Section 1 — the problem it solves>
+1. <Lesson with a discovery title>
 2. ...
 ```
 
-## Lição completa (leitura contínua)
+## Complete lesson (continuous reading)
 
 ```markdown
-**Lição <n> — <título-descoberta>**
+**Lesson <n> — <discovery title>**
 
-<Pergunta-gancho ligando um fato concreto à dúvida central.>
+<Hook question linking a concrete fact to the central doubt.>
 
-## <Caso ou história>
-<Narrativa curta que encarna o conceito.>
+## <Case or story>
+<Short narrative that embodies the concept.>
 
-<Cartão-resumo visual: linha do tempo, ciclo ou comparação em tópicos.>
+<Visual summary card: timeline, cycle or comparison in bullets.>
 
-## <Nome do conceito>
-<Definição depois do caso + suposição escondida do senso comum.>
-<Pergunta reflexiva ao aluno.>
+## <Name of the concept>
+<Definition after the case + the hidden assumption of common sense.>
+<Reflective question to the student.>
 
-## <Evidência>
-<Estudo, dado ou segundo caso, com fonte citada quando houver fonte real.>
+## <Evidence>
+<Study, data point or second case, with a cited source when there is a real source.>
 
-## <Releitura aplicada>
-<O conceito traduzido para a situação do aluno.>
+## <Applied rereading>
+<The concept translated to the student's situation.>
 
-## Confira você mesmo
-1. <Escolha entre duas leituras>
-2. <Completar a frase do mecanismo>
-3. <Mini-cenário com alternativas>
-<Cada uma com explicação do acerto e do erro, depois da tentativa.>
+## Check yourself
+1. <Choice between two readings>
+2. <Complete the sentence of the mechanism>
+3. <Mini-scenario with options>
+<Each one with an explanation of the right and wrong answer, after the attempt.>
 
 ## Continue
-<Próximas lições da seção, pelo título.>
+<Next lessons of the section, by title.>
 ```
 
-## Cartão de revisão espaçada
+## Spaced review card
+
+The JSON keys are kept in Portuguese because they are part of the skill's state format.
 
 ```json
 {
-  "pergunta": "Quem controla o que entra e sai da célula?",
-  "resposta": "A membrana",
-  "curso": "Célula — o básico",
+  "pergunta": "Who controls what enters and leaves the cell?",
+  "resposta": "The membrane",
+  "curso": "Cell — the basics",
   "ultima_revisao": "2026-12-06",
   "proxima_revisao": "2026-12-07",
   "desempenho": "de_novo | dificil | bom | facil"
 }
 ```
 
-## Estado do aluno (progresso.json)
+## Student state (progresso.json)
 
 ```json
 {
@@ -78,8 +80,8 @@ Ao final, você vai:
   "ultima_data_estudo": "2026-12-06",
   "cursos": [
     {
-      "titulo": "Célula — o básico",
-      "objetivo": "entender o básico",
+      "titulo": "Cell — the basics",
+      "objetivo": "understand the basics",
       "modo": "ler",
       "licao_atual": 5,
       "concluidas": [1, 2, 3, 4]
