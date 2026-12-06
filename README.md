@@ -1,6 +1,17 @@
 # Wondercraft — Arte da Curiosidade
 
-Skill em português brasileiro que transforma qualquer tema, link ou anotações em um curso pessoal de microlições de cerca de 3 minutos.
+**AI tutor agent skill: learn anything in 3-minute micro-lessons.**
+Wondercraft is an open-source `SKILL.md` agent skill (Claude Code, Codex and
+compatible agents) that turns any topic, link or notes into a personalized
+microlearning course with a Socratic AI tutor, XP, daily streaks, ranks and
+FSRS-style spaced repetition review.
+
+Skill em português brasileiro que transforma qualquer tema, link ou anotações
+em um curso pessoal de microlições de cerca de 3 minutos — um "Duolingo para
+aprender qualquer coisa" dentro do seu agente de IA.
+
+`agent-skill` · `ai-tutor` · `microlearning` · `spaced-repetition` · `fsrs` ·
+`learn-anything` · `education` · `claude-code` · `codex` · `skill-md`
 
 ## Experiência
 
@@ -41,7 +52,8 @@ wondercraft/
 ├── references/
 │   └── modelos.md        # modelos de cartão de curso, lição, revisão e progresso
 ├── examples/
-│   └── celula.md         # sessão real de teste
+│   ├── celula.md         # sessão real de teste
+│   └── celula-demo.md    # demonstração completa: diagnóstico, lições, XP e revisão
 ├── README.md
 └── LICENSE               # MIT
 ```
@@ -52,3 +64,14 @@ XP vira nível (100 XP por nível) e nível vira patente de curiosidade:
 Aprendiz → Explorador → Investigador → Mestre de Perguntas → Sábio Curioso.
 Sequência diária, congelamento e revisão espaçada global mantêm o hábito
 sem culpa e sem competição.
+
+## Keywords
+
+AI tutor, agent skill, SKILL.md, microlearning, micro-lessons, spaced
+repetition, FSRS, flashcards, gamified learning, daily streak, XP, Socratic
+tutor, personalized course generator, learn anything, educação, aprendizagem
+ativa, revisão espaçada, microlições, tutor de IA.
+
+## Demonstração
+
+Veja a [demonstração completa com o tema célula](examples/celula-demo.md): diagnóstico, curso personalizado, microlições em formatos variados, interação, correção, XP, sequência, revisão espaçada e canvas.
