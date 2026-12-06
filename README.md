@@ -105,7 +105,7 @@ More: [`examples/celula.md`](examples/celula.md) is a summary of a real test ses
 
 Areas of strength: AI agents, digital health, programming and open source.
 
-Created for the Asclépio ecosystem, by Marlon Ferreira (marlon-agents).
+Part of [**CraftLab AI**](https://github.com/craftlab-ai) · Created for the Asclépio ecosystem, by Marlon Ferreira (`marlon-agents`). Live page: https://craftlab-ai.github.io/wondercraft/
 
 ## Structure
 
