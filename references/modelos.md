@@ -65,10 +65,10 @@ The JSON keys are kept in Portuguese because they are part of the skill's state 
   "curso": "Cell — the basics",
   "ideia_central": "the membrane controls what enters and leaves; the cell does not take everything",
   "exemplos_usados": ["nutrient in, toxin blocked"],
-  "transferencias": {"certas": 0, "erradas": 0},
+  "transferencias": [{"data": "2026-12-06", "resultado": "good"}],
   "ultima_revisao": "2026-12-06",
-  "proxima_revisao": "2026-12-07",
-  "desempenho": "de_novo | dificil | bom | facil"
+  "proxima_revisao": "2026-12-10",
+  "intervalo_dias": 4
 }
 ```
 
