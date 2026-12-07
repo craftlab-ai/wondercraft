@@ -147,9 +147,9 @@ Check before sending: if the problem can be solved by copying the lesson's examp
 **4. Feed the spaced review.** The result updates the card of that idea:
 
 - `ideia_central` and `exemplos_usados` are stored on the card. Each new transfer problem adds its example to `exemplos_usados`, so the next one is different again.
-- Wrong on a transfer problem: bring the card back sooner than a normal wrong answer (today or tomorrow), and re-teach with a third context.
-- Right on a transfer problem: space it further than a right answer on the original example, since the student showed the idea carries over. Use the "good" or "easy" intervals.
-- Right only on the original example, never on a new one: the idea is not learned yet. Keep it at the short intervals.
+- Wrong on a transfer problem: `proxima_revisao` = tomorrow (`intervalo_dias` = 1), and re-teach with a third context.
+- Right on a transfer problem: move one step up the ladder of the "good" row (4, 9, 21, 45 days), or the "easy" row (7, 16, 35, 75) if the answer was fast. A right answer on the original example alone earns only the first step.
+- Right only on the original example, never on a new one: the idea is not learned yet. Keep `intervalo_dias` at 1 or 2 until a transfer problem is right.
 
 If the student has no saved lesson yet, say so and offer the first lesson instead of inventing one.
 
@@ -218,15 +218,17 @@ Do not include the student's personal data in the shareable material without exp
 
 ## State and progress
 
-If the environment allows files, keep a `progresso.md` or `progresso.json` with:
+The cards only work if they survive a context reset, so they live in a file, not in memory of the conversation.
 
-- Active courses, map, current lesson and completed lessons.
-- The student's goal, background and preferred mode.
-- XP, level, streak, freezes and last study date.
-- Review cards with next dates, core ideas and examples already used.
-- Mastered concepts and weak points.
+**Where.** One file, `progresso.json`, in the student's working folder (the folder where the agent runs, or the user's skills/notes folder if the agent has one). Use the same path every session. Template: `references/modelos.md`, "Student state".
 
-If there are no files, keep a compact summary of the state in the conversation and show it when the student asks for `/progresso`. Do not claim you saved something if the environment did not really save it.
+**What.** Active courses, goal, background and preferred mode; XP, level, streak, freezes, last study date; and `revisoes`, one object per review card with `pergunta`, `resposta`, `curso`, `ideia_central`, `exemplos_usados`, `transferencias` (list of `{data, resultado}`), `ultima_revisao`, `proxima_revisao` (ISO date) and `intervalo_dias`. Also mastered concepts and weak points.
+
+**When to read.** At the start of every session, before the first message to the student, and on `/progresso`, `/revisar`, `/praticar`. Read the whole file; do not rely on what you remember. If the file is missing, say so and offer the first lesson.
+
+**When to write.** Right after each lesson closing, review answer and transfer problem, before moving on. Change only the fields that changed and keep the rest. Re-read the file to confirm the card is there; only then say it was saved.
+
+**If the environment has no files.** Keep the same JSON in the conversation and show it on `/progresso`, asking the student to paste it back at the start of the next session. Say plainly that without the file or the pasted state the cards are lost after a reset. Never claim a save that did not happen.
 
 ## Quick commands
 
