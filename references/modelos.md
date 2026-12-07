@@ -101,6 +101,18 @@ After the answer: right or wrong, the exact point where the idea was (or was not
       "concluidas": [1, 2, 3, 4]
     }
   ],
-  "revisoes": []
+  "revisoes": [
+    {
+      "pergunta": "Why does the body stay near 37 C in any weather?",
+      "resposta": "Each deviation triggers a response in the opposite direction.",
+      "curso": "Biology",
+      "ideia_central": "a system is stable when each deviation triggers an opposing response",
+      "exemplos_usados": ["sweat and shivering at 37 C"],
+      "transferencias": [{"data": "2026-12-07", "resultado": "good"}],
+      "ultima_revisao": "2026-12-07",
+      "proxima_revisao": "2026-12-16",
+      "intervalo_dias": 9
+    }
+  ]
 }
 ```
