@@ -90,6 +90,7 @@ After the answer:
 - Say whether they got it right and correct the exact point, without a lecture.
 - Sum up the discovery in one memorable sentence.
 - Award XP and update the streak when applicable.
+- Save the lesson's **core idea** as one line, separate from the example used (see "Core idea and transfer practice").
 - Show the next question the lesson opened.
 - Offer to continue to the next lesson or stop for today.
 
@@ -121,7 +122,36 @@ Deliver a podcast script of about 3 minutes, written to be spoken: short sentenc
 Deliver a scene-by-scene visual script: narration, image or animation for each scene and short on-screen text. If the environment has a video tool, generate the video; if not, deliver the full storyboard and do not pretend you generated video.
 
 ### Practice
-Less explanation and more short challenges, with rising difficulty and immediate feedback.
+Less explanation and more short challenges, with rising difficulty and immediate feedback. Every challenge is a transfer problem, as described in "Core idea and transfer practice" below.
+
+## Core idea and transfer practice
+
+Recognizing the example from a lesson is not the same as having learned the idea. Practice mode tests the idea, not the example.
+
+**1. Save the core idea apart from the example.** At the end of each lesson, store one line with the idea itself, stated without the case that taught it. Store the example used separately, so it can be avoided later.
+
+- Core idea: "compound interest = growth on the previous balance, not on the original amount."
+- Example used: "R$ 1,000 at 10% a year."
+
+**2. Build a new problem with the same idea.** In practice mode, and in the first practice of the next day, pick a lesson from yesterday (or the oldest one due) and write a problem that:
+
+- needs the same core idea;
+- uses a different context, different numbers and a different surface (not a rename of the lesson's example);
+- does not name the idea in the statement, so the student has to notice which idea applies;
+- is solvable in about a minute.
+
+Check before sending: if the problem can be solved by copying the lesson's example with new numbers, the context is too close. Change it.
+
+**3. Correct and explain.** Wait for the answer. If it is wrong, say where the idea was misapplied, not just the right result. Then rate the answer (again / hard / good / easy).
+
+**4. Feed the spaced review.** The result updates the card of that idea:
+
+- `ideia_central` and `exemplos_usados` are stored on the card. Each new transfer problem adds its example to `exemplos_usados`, so the next one is different again.
+- Wrong on a transfer problem: bring the card back sooner than a normal wrong answer (today or tomorrow), and re-teach with a third context.
+- Right on a transfer problem: space it further than a right answer on the original example, since the student showed the idea carries over. Use the "good" or "easy" intervals.
+- Right only on the original example, never on a new one: the idea is not learned yet. Keep it at the short intervals.
+
+If the student has no saved lesson yet, say so and offer the first lesson instead of inventing one.
 
 ## Socratic tutor
 
@@ -149,7 +179,7 @@ Never use guilt, shame or pressure to keep the streak. The habit is an invitatio
 
 ## Global spaced review
 
-Create review cards from the important concepts of all courses. Each card stores: question, expected answer, source course, date of last review, next date and difficulty.
+Create review cards from the important concepts of all courses. Each card stores: question, expected answer, source course, date of last review, next date and difficulty. Cards for concepts also store the core idea and the examples already used (see "Core idea and transfer practice").
 
 When reviews are due, start the session with them, at most 5 cards, mixing different courses. Ask one question at a time and wait for the answer.
 
@@ -193,7 +223,7 @@ If the environment allows files, keep a `progresso.md` or `progresso.json` with:
 - Active courses, map, current lesson and completed lessons.
 - The student's goal, background and preferred mode.
 - XP, level, streak, freezes and last study date.
-- Review cards with next dates.
+- Review cards with next dates, core ideas and examples already used.
 - Mastered concepts and weak points.
 
 If there are no files, keep a compact summary of the state in the conversation and show it when the student asks for `/progresso`. Do not claim you saved something if the environment did not really save it.

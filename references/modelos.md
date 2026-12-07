@@ -63,11 +63,25 @@ The JSON keys are kept in Portuguese because they are part of the skill's state 
   "pergunta": "Who controls what enters and leaves the cell?",
   "resposta": "The membrane",
   "curso": "Cell — the basics",
+  "ideia_central": "the membrane controls what enters and leaves; the cell does not take everything",
+  "exemplos_usados": ["nutrient in, toxin blocked"],
+  "transferencias": {"certas": 0, "erradas": 0},
   "ultima_revisao": "2026-12-06",
   "proxima_revisao": "2026-12-07",
   "desempenho": "de_novo | dificil | bom | facil"
 }
 ```
+
+## Transfer problem (practice mode)
+
+```markdown
+**Practice — <idea name hidden: use a neutral title>**
+<New situation, different context and numbers. Does not name the idea.>
+
+<One question.>
+```
+
+After the answer: right or wrong, the exact point where the idea was (or was not) applied, the rating, and the new review date. Add the example used to `exemplos_usados`.
 
 ## Student state (progresso.json)
 
