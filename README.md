@@ -21,6 +21,7 @@ anything" inside your AI agent.
 - Socratic tutor for questions at any moment
 - XP, levels, daily streak and streak freeze
 - Global spaced review, mixing all courses
+- Practice mode with transfer problems: a new problem with the same core idea as a past lesson, feeding the review schedule (see `examples/transfer-practice-demo.md`)
 - Canvas to explore ideas in parallel
 - Course packaged for sharing, with exercises, answer key and review cards
 
